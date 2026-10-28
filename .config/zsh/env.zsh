@@ -1,3 +1,7 @@
+# Misc.
+export API=http://localhost:8080/api/v1
+export WORKSPACE="$WINHOME/Codex_0_1_5/Workspace/"
+
 # Editors
 export EDITOR=nvim
 export VISUAL=nvim
