@@ -21,3 +21,20 @@ y() {
 
   rm -f -- "$tmp"
 }
+
+installed() {
+    case "${1:-}" in
+        java|gradle)
+            local dir="${SDKMAN_DIR:-$HOME/.sdkman}/candidates/$1"
+            if [[ -d "$dir" ]]; then
+                ls -1 "$dir"
+            else
+                printf 'No installed %s versions found.\n' "$1"
+            fi
+            ;;
+        *)
+            printf 'Usage: installed {java|gradle}\n' >&2
+            return 1
+            ;;
+    esac
+}

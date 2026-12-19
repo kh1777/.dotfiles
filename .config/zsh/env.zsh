@@ -1,9 +1,12 @@
 # Misc.
 export API=http://localhost:8080/api/v1
 export WORKSPACE="/home/u341529/Codex_0_1_5/Workspace"
+export WORKTREE="$WORKSPACE/.herdr/worktrees"
+export LAB="$WORKSPACE/work-lab"
+export DOWNLOADS="$WINHOME/Downloads"
 
 # Certificates
-export CA_TOOLKIT_CERTS="$WORKSPACE/projects/ca-toolkit/certs"
+export CA_CERTS="$WORKSPACE/projects/ca-toolkit/certs"
 
 # Editors
 export EDITOR=nvim
